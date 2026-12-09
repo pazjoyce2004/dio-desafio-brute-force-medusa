@@ -4,23 +4,7 @@
 ---
 
 ## Objetivo do Projeto
-A demonstração na prática do funcionamento de ataques de **Força Bruta (Brute Force)** e **Password Spraying** utilizando a ferramenta **Medusa** em um ambiente **Debian Linux** contra serviços vulneráveis que estão hospedados na máquina virtual **Metasploitable 2** (FTP,HTTP/DVWA e SMB), e documentar a validação dos acessos e propor medidas efetivas de mitigação e defesa. Utilizamos os seguintes comandos para instalar as ferramentas necessárias no XFCE do Debian:
-```bash
-apt update && apt install medusa nmap ftp smbclient curl sudo -y.
-
-# Verifica se foi instalado corretamente no sistema e mostra em quais pastas está cada instalação:
-which medusa nmap ftp smbclient curl
-
-# Se estiver correto, o terminal vai responder listando o caminho onde cada programa foi salvo, exatamente assim:
-/usr/bin/medusa
-/usr/bin/nmap
-/usr/bin/ftp
-/usr/bin/smbclient
-/usr/bin/curl
-
-# Mostra a versão da Medusa instalada:
-medusa -V
-```
+A demonstração na prática do funcionamento de ataques de **Força Bruta (Brute Force)** e **Password Spraying** utilizando a ferramenta **Medusa** em um ambiente **Debian Linux** contra serviços vulneráveis que estão hospedados na máquina virtual **Metasploitable 2** (FTP,HTTP/DVWA e SMB), e documentar a validação dos acessos e propor medidas efetivas de mitigação e defesa. 
 
 
 ---
