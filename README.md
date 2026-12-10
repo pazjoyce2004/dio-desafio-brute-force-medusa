@@ -1,3 +1,5 @@
+![Banner](images/00-banner.png)
+
 # Simulação de Ataques de Força Bruta com Debian e Medusa 
 > **Aviso Legal:** Este projeto foi desenvolvido utilizando **Debian 13** (instalado via imagem Netinst com ambiente gráfico XFCE) e **Medusa v2.3** para fins estritamente de pesquisa e aprendizado em um ambiente de laboratório isolado e controlado (máquinas virtuais), como parte do bootcamp de Cibersegurança da **DIO (Digital Innovation One)**. O uso desses comandos contra alvos sem autorização prévia e explícita é ilegal. O uso não autorizado de técnicas de invasão é crime previsto em lei, configurando crime de invasão de dispositivo informático previsto no **Artigo 154-A do Código Penal Brasileiro** (introduzido pela Lei nº 12.737/2012 e atualizado pela Lei nº 14.155/2021).
 
